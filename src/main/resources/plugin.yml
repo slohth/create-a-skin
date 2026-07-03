@@ -1,0 +1,6 @@
+main: dev.slohth.cas.CAS
+name: "cas"
+version: "dev"
+api-version: 1.21
+author: "Brandon @slohth"
+description: "Create-A-Skin (like CAS from the Sims) in Minecraft!"
